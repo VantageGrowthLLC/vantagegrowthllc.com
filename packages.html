@@ -307,6 +307,7 @@ header .wrap.nav{max-width:none;padding-left:clamp(28px,5vw,120px);padding-right
 .foot-row .legal-link{font-size:13px;letter-spacing:.04em;opacity:.8;text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:4px}
 .foot-row .legal-link:hover{opacity:1}
 </style>
+<link rel="stylesheet" href="css/additions.css">
 </head>
 <body>
 <header>
@@ -346,8 +347,9 @@ header .wrap.nav{max-width:none;padding-left:clamp(28px,5vw,120px);padding-right
       <div><div class="eyebrow">Packages</div><h1 class="ph">Start where it makes sense.</h1></div>
       <p><span class="launch">Launch pricing through Friday, January 1.</span> Sign up by then to lock in launch rates for your first 6 months on monthly plans. Update fees only apply in months your website is updated.</p>
     </div>
+    <div class="finder"></div>
     <div class="pkgs">
-      <div class="pkg">
+      <div class="pkg" data-pack="foundation">
         <div class="tier"><span>Package 03</span><div class="roundel">3</div></div>
         <h3>The Formation Lap</h3>
         <p class="tagline">Every race starts here.</p>
@@ -356,7 +358,7 @@ header .wrap.nav{max-width:none;padding-left:clamp(28px,5vw,120px);padding-right
         <ul><li>Custom website design</li><li>Hosting &amp; domain guidance</li><li>Pay-as-you-update pricing</li></ul>
         <a class="btn btn-dark" href="checkout.html?package=foundation">Get Started</a>
       </div>
-      <div class="pkg feat">
+      <div class="pkg feat" data-pack="full">
         <div class="flag">Best value</div>
         <div class="tier"><span>Package 01</span><div class="roundel">1</div></div>
         <h3>Pole Vantage</h3>
@@ -366,7 +368,7 @@ header .wrap.nav{max-width:none;padding-left:clamp(28px,5vw,120px);padding-right
         <ul><li>Website and the full marketing engine</li><li>Full financial structuring: bookkeeping, planning &amp; expenses</li><li>Monthly strategy call &amp; priority support</li></ul>
         <a class="btn btn-primary" href="checkout.html?package=full">Get Started</a>
       </div>
-      <div class="pkg">
+      <div class="pkg" data-pack="partnership">
         <div class="tier"><span>Package 02</span><div class="roundel">2</div></div>
         <h3>The Racing Line</h3>
         <p class="tagline">Choose your line: marketing or finance.</p>
@@ -418,5 +420,6 @@ header .wrap.nav{max-width:none;padding-left:clamp(28px,5vw,120px);padding-right
   document.addEventListener('keydown',function(e){if(e.key==='Escape')t(false)});
 })();
 </script>
+<script src="js/finder.js"></script>
 </body>
 </html>

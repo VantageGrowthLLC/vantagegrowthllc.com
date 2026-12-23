@@ -329,7 +329,8 @@ header .wrap.nav{max-width:none;padding-left:clamp(28px,5vw,120px);padding-right
 /* footer legal links */
 .foot-row .legal-link{font-size:13px;letter-spacing:.04em;opacity:.8;text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:4px}
 .foot-row .legal-link:hover{opacity:1}
-</style></head>
+</style><link rel="stylesheet" href="css/additions.css">
+</head>
 <body>
 <header>
   <div class="wrap nav">
@@ -471,6 +472,7 @@ header .wrap.nav{max-width:none;padding-left:clamp(28px,5vw,120px);padding-right
   document.addEventListener('keydown',function(e){if(e.key==='Escape')t(false)});
 })();
 </script>
+<script src="js/flag.js"></script>
 <script id="inquiry-js">
 (function(){
   var f=document.getElementById('inq-form');
@@ -479,6 +481,21 @@ header .wrap.nav{max-width:none;padding-left:clamp(28px,5vw,120px);padding-right
   if(location.protocol.indexOf('http')===0){nx.value=location.origin+'/thank-you.html';}
   var em=document.getElementById('inq-email'),ph=document.getElementById('inq-phone');
   var err=document.getElementById('inq-err'),btn=document.getElementById('inq-btn');
+  // Shows the thank-you message on this page. The separate thank-you page stays as the backup.
+  function thanks(){
+    var sec=document.getElementById('inquiry');
+    if(!window.vgFlag||!sec){location.href=nx.value;return;}
+    var who=(f.elements['Name'].value||'').trim().split(/\s+/)[0];
+    window.vgFlag(function(){
+      sec.className='thx';
+      sec.innerHTML='<div class="wrap thx-wrap"><div class="thx-check" aria-hidden="true"></div><div class="eyebrow">Inquiry received</div><h1 class="ph thx-h" tabindex="-1"></h1><p class="thx-lead">We\u2019re truly grateful you reached out. Your inquiry is already with our team, and we\u2019ll be in touch within 1\u20132 business days.</p><p class="thx-sub">Need us sooner? Call <a href="tel:+16197304442">(619) 730-4442</a> or email <a href="mailto:contact@vantagegrowthllc.com">contact@vantagegrowthllc.com</a>.</p><div class="thx-ctas"><a class="btn btn-dark" href="index.html">Back to Home</a><a class="btn btn-outline" href="packages.html">Explore Packages</a></div></div>';
+      var h=sec.querySelector('h1');h.textContent='Thanks, '+who+'.';
+      document.documentElement.style.scrollBehavior='auto';window.scrollTo(0,0);document.documentElement.style.scrollBehavior='';
+      h.focus({preventScroll:true});
+      // Keeps Google Analytics counting this the way it counted the old thank-you page.
+      if(typeof gtag==='function')gtag('event','page_view',{page_title:'Thank You | Vantage Growth',page_location:nx.value});
+    });
+  }
   function clear(){err.textContent='';[em,ph].forEach(function(i){i.classList.remove('bad')});f.querySelectorAll('[required]').forEach(function(i){i.classList.remove('bad')});}
   f.addEventListener('input',function(e){if(e.target.classList)e.target.classList.remove('bad');});
   f.addEventListener('submit',function(e){
@@ -505,7 +522,7 @@ header .wrap.nav{max-width:none;padding-left:clamp(28px,5vw,120px);padding-right
       fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:fd})
         .then(function(r){return r.json().then(function(j){return {ok:r.ok&&j.success,j:j};});})
         .then(function(res){
-          if(res.ok){location.href=nx.value;return;}
+          if(res.ok){thanks();return;}
           throw new Error((res.j&&res.j.message)||'send failed');
         })
         .catch(function(){

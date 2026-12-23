@@ -26,7 +26,8 @@
 <meta name="twitter:title" content="Small Business Marketing &amp; Bookkeeping | Vantage Growth">
 <meta name="twitter:description" content="Vantage Growth is a San Diego agency for small businesses: social media, email, ads, websites and video, plus bookkeeping and financial planning. One team, one view.">
 <meta name="twitter:image" content="https://vantagegrowthllc.com/img/vantage-growth-logo-preview.jpg">
-<link rel="preload" as="image" href="img/hero.jpg">
+<link rel="preload" as="image" href="img/hero-bg.webp">
+<link rel="preload" as="image" href="img/hero-car.webp">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Vantage Growth","legalName":"Vantage Growth LLC","url":"https://vantagegrowthllc.com/","email":"contact@vantagegrowthllc.com","image":"https://vantagegrowthllc.com/img/vantage-growth-logo-preview.jpg","description":"Vantage Growth is a San Diego agency for small businesses: social media, email, ads, websites and video, plus bookkeeping and financial planning. One team, one view.","areaServed":"San Diego, CA","sameAs":["https://www.instagram.com/vantagegrowthllc/"],"knowsAbout":["Social media management","Email marketing","Ads management","Website design","Video editing","Bookkeeping","Financial planning","Expense management"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Packages","itemListElement":[{"@type":"Offer","name":"The Formation Lap","description":"Custom website design, hosting and domain guidance.","price":"225","priceCurrency":"USD"},{"@type":"Offer","name":"The Racing Line","description":"Website plus Marketing or Financial services, with a monthly strategy call.","price":"150","priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":"150","priceCurrency":"USD","unitText":"MONTH"}},{"@type":"Offer","name":"Pole Vantage","description":"Website, full marketing and full financial structuring, with a monthly strategy call and priority support.","price":"200","priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":"200","priceCurrency":"USD","unitText":"MONTH"}}]}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -348,6 +349,7 @@ header .wrap.nav{max-width:none;padding-left:clamp(28px,5vw,120px);padding-right
 .foot-row .legal-link{font-size:13px;letter-spacing:.04em;opacity:.8;text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:4px}
 .foot-row .legal-link:hover{opacity:1}
 </style>
+<link rel="stylesheet" href="css/additions.css">
 </head>
 <body class="home">
 
@@ -380,7 +382,11 @@ header .wrap.nav{max-width:none;padding-left:clamp(28px,5vw,120px);padding-right
   <div class="stripe"></div>
 </div>
 
-<section class="hero hero-v2" id="top">
+<section class="hero hero-v2 hero-live" id="top">
+  <div class="scene-box" aria-hidden="true"><div class="scene">
+    <div class="scene-bg"><img src="img/hero-bg.webp" alt=""><img class="dusk" src="img/hero-bg-dusk.webp" alt=""></div>
+    <div class="scene-car"><img src="img/hero-car.webp" alt=""><img class="dusk" src="img/hero-car-dusk.webp" alt=""><div class="scene-glow"></div></div>
+  </div></div>
   <div class="wrap">
     <div class="eyebrow">Marketing &amp; Financial Services</div>
     <h1>Find your<br><em>Vantage</em> point.</h1>
@@ -403,11 +409,19 @@ header .wrap.nav{max-width:none;padding-left:clamp(28px,5vw,120px);padding-right
   <div class="wrap">
     <div class="eyebrow">What we do</div>
     <h2>Two disciplines, one growth plan.</h2>
-    <div class="m-list">
-      <a class="m-row" href="services.html"><span class="num">01</span><b>Social Media <span class="amp">&amp;</span> Content</b><i>&rarr;</i><small>Social media and video that build real engagement.</small></a>
-      <a class="m-row" href="services.html"><span class="num">02</span><b>Email <span class="amp">&amp;</span> Ads</b><i>&rarr;</i><small>Campaigns that reach the right people, with measurable results.</small></a>
-      <a class="m-row" href="services.html"><span class="num">03</span><b>Website Design</b><i>&rarr;</i><small>Custom websites that do the selling.</small></a>
-      <a class="m-row" href="services.html"><span class="num">04</span><b>Financial Structuring</b><i>&rarr;</i><small>Bookkeeping, decision planning and expense management.</small></a>
+    <div class="m-disc">
+      <h3>Marketing</h3>
+      <div class="m-list">
+        <a class="m-row" href="services.html"><b>Social Media <span class="amp">&amp;</span> Video</b><i>&rarr;</i><small>Social media and video that build real engagement.</small></a>
+        <a class="m-row" href="services.html"><b>Email <span class="amp">&amp;</span> Ads</b><i>&rarr;</i><small>Campaigns that reach the right people, with measurable results.</small></a>
+        <a class="m-row" href="services.html"><b>Website Design</b><i>&rarr;</i><small>Custom websites that do the selling.</small></a>
+      </div>
+      <h3 class="fin">Finance</h3>
+      <div class="m-list">
+        <a class="m-row" href="services.html"><b>Bookkeeping</b><i>&rarr;</i><small>Every transaction reconciled and tax-ready at year end.</small></a>
+        <a class="m-row" href="services.html"><b>Expense Management</b><i>&rarr;</i><small>Monthly reviews that cut waste.</small></a>
+        <a class="m-row" href="services.html"><b>Decision Hub</b><i>&rarr;</i><small>Forecasts before you make the big moves.</small></a>
+      </div>
     </div>
     <a class="m-link" href="services.html">All services &rarr;</a>
   </div>
@@ -425,10 +439,11 @@ header .wrap.nav{max-width:none;padding-left:clamp(28px,5vw,120px);padding-right
     <div class="eyebrow">Packages</div>
     <h2>Start where it makes sense.</h2>
     <p class="m-launch">Launch pricing through Fri, Jan 1</p>
+    <div class="finder"></div>
     <div class="m-list">
-      <a class="m-row m-prow" href="packages.html"><b>Pole Vantage<span class="tag">BEST VALUE</span></b><span class="pr"><s>$550</s>$200<em>/mo</em></span><i>&rarr;</i><small>Website, full marketing + financial structuring</small></a>
-      <a class="m-row m-prow" href="packages.html"><b>The Racing Line</b><span class="pr"><s>$400</s>$150<em>/mo</em></span><i>&rarr;</i><small>Website + Marketing or Financial track</small></a>
-      <a class="m-row m-prow" href="packages.html"><b>The Formation Lap</b><span class="pr"><s>$600</s>$225 <em>once</em></span><i>&rarr;</i><small>Custom website, hosting &amp; domain guidance</small></a>
+      <a class="m-row m-prow" data-pack="full" href="packages.html"><b>Pole Vantage<span class="tag">BEST VALUE</span></b><span class="pr"><s>$550</s>$200<em>/mo</em></span><i>&rarr;</i><small>Website, full marketing + financial structuring</small></a>
+      <a class="m-row m-prow" data-pack="partnership" href="packages.html"><b>The Racing Line</b><span class="pr"><s>$400</s>$150<em>/mo</em></span><i>&rarr;</i><small>Website + Marketing or Financial track</small></a>
+      <a class="m-row m-prow" data-pack="foundation" href="packages.html"><b>The Formation Lap</b><span class="pr"><s>$600</s>$225 <em>once</em></span><i>&rarr;</i><small>Custom website, hosting &amp; domain guidance</small></a>
     </div>
     <a class="btn btn-dark" href="packages.html">Compare packages &rarr;</a>
   </div>
@@ -440,11 +455,23 @@ header .wrap.nav{max-width:none;padding-left:clamp(28px,5vw,120px);padding-right
       <div><div class="eyebrow">What we do</div><h2>Two disciplines, one growth plan.</h2></div>
       <p>Most small businesses hire a marketer and an accountant who operate on separate tracks. At Vantage Growth, we work alongside you to grow your brand's exposure and give you a clear financial picture, so you always know what's reaching the bank.</p>
     </div>
-    <div class="services">
-      <div class="svc"><span class="num">01</span><h3>Social Media <span class="amp">&amp;</span> Content</h3><p>Strategic social media management and video editing designed to build authentic connections and drive engagement across every platform.</p></div>
-      <div class="svc"><span class="num">02</span><h3>Email <span class="amp">&amp;</span> Ads</h3><p>High-performance email marketing and paid ads management that reach your ideal audience with precision and measurable results.</p></div>
-      <div class="svc"><span class="num">03</span><h3>Website Design</h3><p>Custom digital experiences that do the selling. Websites built around your brand's voice and your goals.</p></div>
-      <div class="svc fin"><span class="num">04</span><h3>Financial Structuring</h3><p>Bookkeeping, financial decision planning and expense management, for the clarity and stability your business needs to grow.</p></div>
+    <div class="disc">
+      <div>
+        <h3>Marketing</h3>
+        <dl>
+          <div><dt>Social Media <span class="amp">&amp;</span> Video</dt><dd>Social media management and video editing designed to build authentic connections and drive engagement across every platform.</dd></div>
+          <div><dt>Email <span class="amp">&amp;</span> Ads</dt><dd>Email marketing and paid ads management that reach your ideal audience with precision and measurable results.</dd></div>
+          <div><dt>Website Design</dt><dd>Websites built around your brand's voice and your goals, that do the selling for you.</dd></div>
+        </dl>
+      </div>
+      <div class="fin">
+        <h3>Finance</h3>
+        <dl>
+          <div><dt>Bookkeeping</dt><dd>Every transaction categorized and reconciled, with a tax-ready package at year end.</dd></div>
+          <div><dt>Expense Management</dt><dd>Monthly reviews of your subscriptions, suppliers and fees that cut waste, so more of every sale stays in your business.</dd></div>
+          <div><dt>Decision Hub</dt><dd>Pricing and cash-flow forecasts before you make the big moves.</dd></div>
+        </dl>
+      </div>
     </div>
   </div>
 </section>
@@ -465,14 +492,6 @@ header .wrap.nav{max-width:none;padding-left:clamp(28px,5vw,120px);padding-right
         <tr><td>Decision support</td><td data-row="Software">Dashboards only</td><td class="vg" data-row="Vantage Growth">Actionable advice</td></tr>
       </tbody>
     </table>
-
-    <div class="head" style="margin:90px 0 0;justify-content:center;text-align:center"><div><div class="eyebrow">What that looks like every month</div></div></div>
-    <div class="monthly" style="margin-top:28px">
-      <div class="month"><h3>Bookkeeping</h3><p>Every transaction categorized and reconciled, with a tax-ready package at year end.</p></div>
-      <div class="month"><h3>Expense Management</h3><p>Monthly reviews of your subscriptions, suppliers and fees that cut waste and keep spending on target, so more of every sale stays in your business.</p></div>
-      <div class="month"><h3>Decision Hub</h3><p>Pricing and cash-flow forecasts before you make the big moves.</p></div>
-      <div class="month"><h3>Growth Ops</h3><p>Social media, email, ads and video, planned around what is actually profitable.</p></div>
-    </div>
     <div class="band">
       <div><div class="eyebrow">Where marketing meets the money</div><p class="big">Most agencies only see the clicks. We see the clicks and the books.</p></div>
       <a class="btn btn-primary" href="#packages">Compare packages →</a>
@@ -486,8 +505,9 @@ header .wrap.nav{max-width:none;padding-left:clamp(28px,5vw,120px);padding-right
       <div><div class="eyebrow">Packages</div><h2>Start where it makes sense.</h2></div>
       <p><span class="launch">Launch pricing through Friday, January 1.</span> Sign up by then to lock in launch rates for your first 6 months on monthly plans. Update fees only apply in months your website is updated.</p>
     </div>
+    <div class="finder"></div>
     <div class="pkgs">
-      <div class="pkg">
+      <div class="pkg" data-pack="foundation">
         <div class="tier"><span>Package 03</span><div class="roundel">3</div></div>
         <h3>The Formation Lap</h3>
         <p class="tagline">Every race starts here.</p>
@@ -496,7 +516,7 @@ header .wrap.nav{max-width:none;padding-left:clamp(28px,5vw,120px);padding-right
         <ul><li>Custom website design</li><li>Hosting &amp; domain guidance</li><li>Pay-as-you-update pricing</li></ul>
         <a class="btn btn-dark" href="checkout.html?package=foundation">Get Started</a>
       </div>
-      <div class="pkg feat">
+      <div class="pkg feat" data-pack="full">
         <div class="flag">Best value</div>
         <div class="tier"><span>Package 01</span><div class="roundel">1</div></div>
         <h3>Pole Vantage</h3>
@@ -506,7 +526,7 @@ header .wrap.nav{max-width:none;padding-left:clamp(28px,5vw,120px);padding-right
         <ul><li>Website and the full marketing engine</li><li>Full financial structuring: bookkeeping, planning &amp; expenses</li><li>Monthly strategy call &amp; priority support</li></ul>
         <a class="btn btn-primary" href="checkout.html?package=full">Get Started</a>
       </div>
-      <div class="pkg">
+      <div class="pkg" data-pack="partnership">
         <div class="tier"><span>Package 02</span><div class="roundel">2</div></div>
         <h3>The Racing Line</h3>
         <p class="tagline">Choose your line: marketing or finance.</p>
@@ -655,5 +675,7 @@ header .wrap.nav{max-width:none;padding-left:clamp(28px,5vw,120px);padding-right
   });
 })();
 </script>
+<script src="js/hero.js"></script>
+<script src="js/finder.js"></script>
 </body>
 </html>
